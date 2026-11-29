@@ -2,13 +2,22 @@
    VARIABLES
 ========================= */
 
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap');
+
 :root {
   --color-bg-main: #ffe4d4;
-  --color-bg-secondary: #ecc2a9;
+  --color-bg-secondary: #F2D3C3;
 
-  --color-primary: #cf0001;
-  --color-accent: #f3af87;
+  --color-primary: #B9272D;
+  --color-accent: #E9A987;
+
+  --color-text: #514542;
+  --color-text-secondary: #75635C;
+  
   --color-white: #ffffff;
+
+  --font-heading: 'Boogaloo', serif;
+  --font-body: 'Lato', sans-serif;
 
   --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.08);
   --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.1);
@@ -24,7 +33,15 @@
 
 body {
   background-color: var(--color-bg-main);
-  color: var(--color-primary);
+  color: var(--color-text);
+
+  font-family: var(--font-body);
+  font-size: 17px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
 }
 
 /*.section-main {
@@ -406,16 +423,40 @@ footer .social-icons a {
 .btn-red {
   border-radius: var(--radius);
   padding: 8px 18px;
-  font-weight: 500;
+  font-weight: 400;
 
-  color: var(--color-primary);
-  background-color: transparent;
-  border: 1px solid var(--color-primary);
+  font-family: var(--font-heading);
+
+background-color: var(--color-primary);
+  color: var(--color-white);
+
+ 
 
   text-decoration: none !important;
 }
 
 .btn-red:hover {
+   color: var(--color-primary);
+  background-color: transparent;
+  border: 1px solid var(--color-primary);
+}
+
+.btn-red-filter {
+  border-radius: var(--radius);
+  padding: 8px 18px;
+  font-weight: 400;
+
+  font-family: var(--font-heading);
+
+
+   color: var(--color-primary);
+  background-color: transparent;
+  border: 1px solid var(--color-primary); 
+
+  text-decoration: none !important;
+}
+
+.btn-red-filter:hover {
   background-color: var(--color-primary);
   color: var(--color-white);
 }
@@ -423,15 +464,20 @@ footer .social-icons a {
 .btn-white {
   border-radius: var(--radius);
   padding: 8px 18px;
-  font-weight: 500;
+  font-weight: 400;
 
-  color: var(--color-bg-main);
-  border: 1px solid var(--color-bg-main);
+  font-family: var(--font-heading);
+
+  background-color: var(--color-accent);
+  color: var(--color-white);
+
+  
 }
 
 .btn-white:hover {
-  background-color: var(--color-accent);
-  color: var(--color-white);
+  background-color: transparent;
+  color: var(--color-bg-main);
+  border: 1px solid var(--color-bg-main);
 }
 
 .btn-red,

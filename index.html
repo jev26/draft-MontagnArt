@@ -73,6 +73,7 @@
     }
 
     .card-title {
+      color: var(--color-primary);
       margin-bottom: 1rem;
       font-size: 1.5rem;
     }
@@ -176,6 +177,71 @@
     .bg-concept-6 {
       background-image: url('img-concepts/Site_fond_randonnee_sur_mesure.png');
     }
+
+
+/* pour intégration vidéo */
+    .video-square {
+    width: 80%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.video-square iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* pour livre d'or */
+
+.temoignage-card {
+  background: var(--color-white);
+  /*rgba(250, 248, 242, 0.93);*/
+  padding: 25px 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+  min-height: 230px;
+}
+
+.temoignage-card p {
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.temoignage-card strong {
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+.etoiles {
+  color: var(--color-accent);
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.ajout-temoignage {
+  background: var(--color-bg-secondary);
+  text-align: center;
+}
+
+.btn-livre-or {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 30px;
+  padding: 9px 20px;
+}
+
+.btn-livre-or:hover {
+  background: var(--color-accent);
+  color: var(--color-white);
+  /*color: var(--color-primary);*/
+  /*border: 1px solid var(--color-primary);*/
+}
+
   </style>
 
 </head>
@@ -205,42 +271,69 @@
         <div class="row align-items-center">
           <!-- TEXTE -->
           <div class="col-md-6">
-            <h2>Bienvenue dans l'univers de Montagn'Art !</h2>
-
-            <p class="fw-bold">Ici, je vous invite à vivre des activités ludiques, créatives et ressourçantes — des
-              expériences en
-              pleine nature pour s’émerveiller, apprendre… et surtout, prendre le temps de vivre. Chaque sortie est une
-              occasion de découvrir le monde qui nous entoure.</p>
-            <p>Que vous soyez en famille, entre amis, jeunes, aînés ou même en entreprise, vous trouverez ici des
-              propositions adaptées à chacun. </p>
-            <p>Envie d’une expérience unique ? Je crée également des sorties sur mesure, selon vos envies et vos
-              besoins.
+            <h2 style="color: var(--color-primary);">
+              Découverte, observation et création...
+            </h2>
+            <h4 class="mb-5">
+              ... sont les maîtres mots de mon activité.
+            </h4>
+            <p>
+              Au travers de la <span style="color: var(--color-primary); font-weight: bold; ">découverte</span> du monde extérieur, je souhaite sensibiliser chaque personne à ce qui nous entoure. Leur faire connaître certains enjeux, des espèces et apprécier tout ce qui nous entoure afin de mieux pouvoir protéger notre environnement.
             </p>
-            <p class="fw-bold">Bonne visite, et au plaisir de vous rencontrer en pleine nature ! </p>
-            <div class="text-center mt-3 mb-5">
+            <p>
+             <span style="color: var(--color-primary); font-weight: bold; ">Observer</span>, pour voir de nos propres yeux. Découvrir par soi-même l’importance de la nature et le rôle de chaque être vivant.
+            </p>
+            <p>
+              Par la <span style="color: var(--color-primary); font-weight: bold; ">création</span>, je vous emmènerai dans mon univers. Réaliser une œuvre au grand air permet d’observer d’une nouvelle manière et de contempler le décor. C’est par la création que vous pourrez vous plonger pleinement dans l’instant.
+            </p>
+            <p class="mt-5" style="font-weight: bold;">
+              Venez découvrir un nouveau monde aux côtés d’une accompagnatrice en montagne passionnée !
+            </p>
+
+            <!--<p class="fw-bold">Bonne visite, et au plaisir de vous rencontrer en pleine nature ! </p>-->
+            <!--<div class="text-center mt-3 mb-5">
               <a href="about.html" class="btn-red mt-3 d-inline-block text-center">EN SAVOIR PLUS</a>
-            </div>
+            </div>-->
           </div>
+
           <!-- IMAGE -->
           <div class="col-md-6 d-flex justify-content-center">
             <img src="sorties/Val_Bagnes/Val_Bagnes_1.webp" style="height: 50vh;" class="img-fluid rounded"
               alt="Randonnée en Val de Bagnes" loading="lazy" decoding="async" />
           </div>
+          
+          
+          <!--<div class="col-md-6 d-flex justify-content-center">
+    <div class="video-square">
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/KQqIugq8h50?autoplay=1&mute=1&loop=1&playlist=KQqIugq8h50&controls=0&playsinline=1&rel=0"
+            title="Montagn'Art"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>-->
+
+          
+
         </div>
       </div>
     </section>
 
-    <!-- section pk pas vous -->
-    <section class="container-fluid g-0">
-      <div class="image-block" style="background-image: url('img/MontagnArt_Grand\ Combin_Mont\ Velan.webp');">
-        <div class="px-3" style="color: #ffe4d4; text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);">
-          <h2 class='mb-3'> Et pourquoi pas vous ?</h2>
-          <h5 class='mb-5'>
-            Découvrez mes prochaines randonnées organisées<br>
-            Contactez-moi directement pour un programme à la carte
-          </h5>
-          <a class="btn-white" href="contact.html">
-            Me contacter</a>
+    <!-- bannière -->
+    <section>
+      <div class="row g-0 align-items-center">
+        <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
+          <img src="img/Montagn-art_banniereAccueil-Decouvre.png" class="img-fluid"
+                alt="Découvre" loading="lazy" decoding="async" />
+        </div>
+        <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
+          <img src="img/Montagn-art_banniereAccueil-Observe.png" class="img-fluid"
+                alt="Observe" loading="lazy" decoding="async" />
+        </div>
+        <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
+          <img src="img/Montagn-art_banniereAccueil-Cree.png" class="img-fluid"
+                alt="Crée" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -250,129 +343,49 @@
 
       <!-- Titre section -->
       <div class="text-center mb-5">
-        <h2 class="mb-3"><i>Chaque randonnée est une oeuvre d'art unique, où la nature, l'effort et la découverte se
+        <h2 class="mb-3" style="color: var(--color-primary);"><i>Chaque randonnée est une oeuvre d'art unique, où la nature, l'effort et la découverte se
             rencontrent pour
             offrir une expérience. </i></h2>
-        <h5 class="text-muted">Prochaines excursions proposées</h5>
+        <h4 class="text-muted">Prochaines excursions proposées</h4>
       </div>
 
       <!-- GRID CARDS -->
       <div class="d-flex justify-content-center align-items-center row g-4">
 
-        <!--<div class="col-12 col-md-6">
-          <article class="card-custom h-100">
-
-            <!-- Image --
-            <img src="sorties/printemps_26/MontagnArt_Rando_aquarelle_PetitMont.webp" class="img-card"
-              alt="Aquarelle au Petit-Mont" loading="lazy" decoding="async">
-
-            <!-- Contenu --
-            <div class="card-content">
-
-              <h3 class="card-title">
-                Aquarelle au Petit-Mont
-              </h3>
-
-              <p class="card-description">
-                Une journée de marche et de création dans un cadre saisissant au pied des parois calcaires emblématiques
-                de la région de la Gruyère ! Nous emprunterons les sentiers dans la vallée du Petit Mont, c’est dans ce
-                lieu inspirant que nous prendrons nos pinceaux en main pour saisir la lumière, les textures et
-                l’atmosphère unique des alpages. Tout au long du parcours, je vous guiderai pas à pas dans la
-                réalisation
-                de vos aquarelles, pour réaliser des œuvres uniques.
-              </p>
-
-              <!-- Infos --
-              <ul class="card-infos">
-                <li><strong>Date :</strong> samedi 27 juin 2026</li>
-                <li><strong>Lieu :</strong> Charmey (FR)</li>
-                <li><strong>Horaire :</strong> 9h30 - 15h</li>
-                <li><strong>Parcours :</strong> 6km avec 330m de dénivelé +/-</li>
-                <li><strong>Prix :</strong> 60 CHF - Prix famille sur demande</li>
-              </ul>
-
-              <!-- CTA --
-              <div class="card-footer-custom">
-                <a class="btn-red" href="https://forms.gle/bt9U4aD5mQkwCvqQ9">
-                  Inscription
-                </a>
-              </div>
-
-            </div>
-          </article>
-        </div>-->
-
-        <!--<div class="col-12 col-md-6">
-          <article class="card-custom h-100">
-
-            <!-- Image --
-            <img src="sorties/printemps_26/MontagnArt-carnet-trek.webp" class="img-card" alt="Carnet de trek"
-              loading="lazy" decoding="async">
-
-            <!-- Contenu --
-            <div class="card-content">
-
-              <h3 class="card-title">
-                Carnet de trek
-              </h3>
-
-              <p class="card-description">
-                Échappez le temps d’un week-end à votre quotidien. Découvrez la montagne autrement en la peignant à
-                l’aquarelle ! Je vous guiderai pas à pas durant le séjour pour retranscrire les paysages.</p>
-
-              <!-- Infos --
-              <ul class="card-infos">
-                <li><strong>Date :</strong> samedi 4 au dimanche 5 juillet 2026</li>
-                <li><strong>Lieu :</strong> Mauvoisin (VS)</li>
-                <li><strong>Nuit :</strong> Cabane Chanrion</li>
-                <li><strong>Prix :</strong> 300–450 CHF - selon inscrits</li>
-              </ul>
-
-              <!-- CTA --
-              <div class="card-footer-custom">
-                <a class="btn-red" href="trek.html">
-                  Détails
-                </a>
-              </div>
-
-            </div>
-          </article>
-        </div>-->
-
         <div class="col-12 col-md-6">
           <article class="card-custom h-100">
 
             <!-- Image -->
-            <img src="sorties/Montagn-art_decouverte_ongules_des_cimes.webp" class="img-card"
-              alt="Peindre en nature" loading="lazy" decoding="async">
+            <img src="img/Montagn-art_epicea-tavillon.jpg" class="img-card"
+              alt="Randonnée de l'épicéa au tavillon" loading="lazy" decoding="async">
 
             <!-- Contenu -->
             <div class="card-content">
 
               <h3 class="card-title">
-                Découverte des ongulés des cimes
+                De l’épicéa au tavillon
               </h3>
 
-              <p> Samedi 14 novembre 2026 • Charmey (FR) • 8h - 14h30</p>
+              <p style="font-weight: bold;"> Samedi 20 mars 2027 • 13h à 16h30 • Charmey (FR)</p>
 
-              <h6 class="card-description text-center">
-                Une randonnée pour partir à la rencontre des bouquetins et des chamois. Apprenez à reconnaître les habitants de nos montagnes, découvrir leurs adaptations et chercher leurs traces.
-              </h6>
+              <h5 class="card-description text-center">
+                L’épicéa, ce résineux souvent appelé “sapin” regorge de secrets. Comprenez son histoire, nous approfondirons une de ces utilisations, le tavillonnage.
+              </h5>
 
               <!-- Infos -->
               <ul class="card-infos">
-                <li><strong>Effort demandé</strong><br> Parcours moyen - 11km avec  570 m de dénivelé positif sur chemin de montagne</li>
-                <li><strong>Observer</strong><br> Apprenez à différencier les espèces et comprendre leurs habitudes. Les observations d’animaux sauvages ne peuvent pas être garanties.</li>
+                <li><strong>Effort demandé</strong><br>Parcours facile - 6 km avec  200 m de dénivelé positif sur chemin de randonnée</li>
+                <li><strong>Découvrer</strong><br>Le cheminement d’un savoir-faire ancestral, classé au patrimoine vous sera dévoilé. Apprenez à différencier les résineux qui recouvrent les préalpes et les enjeux de la forêt.</li>
               </ul>
 
               <br>
 
-              <h4>50 CHF</h4>              
-              <p>Prix famille sur demande</p>
+              <h4>55 CHF</h4>              
+              <p style="color: var(--color-text-secondary);">Prix famille sur demande</p>
 
               <!-- CTA -->
               <div class="card-footer-custom">
-                <a class="btn-red" href="https://forms.gle/QWvKc6sYciuba3NU6">
+                <a class="btn-red" href="https://forms.gle/f1gKYBk8fiDe6SvQ7">
                   Inscription
                 </a>
               </div>
@@ -385,33 +398,33 @@
           <article class="card-custom h-100">
 
             <!-- Image -->
-            <img src="sorties/Montagn-art_aquarelle_Lavaux.png" class="img-card"
-              alt="Les grands oiseaux" loading="lazy" decoding="async">
+            <img src="img/Montagn-art_Aquarelle-Prealpes.jpg" class="img-card"
+              alt="Aquarelle Préalpes" loading="lazy" decoding="async">
 
             <!-- Contenu -->
             <div class="card-content">
 
               <h3 class="card-title">
-                Découverte de l'Aquarelle en Lavaux
+                Aquarelle des Préalpes
               </h3>
 
-              <p> Dimanche 15 novembre 2026 • Gare de Cully (VD) • 12h30 - 17h</p>
+              <p style="font-weight: bold;"> Dimanche 11 avril 2027 • 9h à 17h • Auberge la Cergniaulaz, Montreux (VD)</p>
 
-              <h6 class="card-description text-center">
-                Venez découvrir cette technique qui mélange les pigments à l’eau dans un magnifique panorama, au cœur du Lavaux. Aucun prérequis nécessaire, juste l’envie de créer.
-              </h6>
+              <h5 class="card-description text-center">
+                Sur les Hauts de Montreux, vous aurez l'occasion de peindre un paysage à l’aquarelle. Dent de Lys, Moléson et bien d’autres sommets seront votre fond de toile.
+              </h5>
 
               <!-- Infos -->
               <ul class="card-infos">
-                <li><strong>Effort demandé</strong> <br> Parcours facile - 7 km avec 200m de dénivelé positif</li>
-                <li><strong>Créer 🎨</strong> <br> Découvre l’aquarelle en étant accompagné par une artiste. Vous serez suivi, pas à pas pour être initié à cette technique.</li>
+                <li><strong>Effort demandé</strong> <br>Parcours moyen - 8 km avec 500m de dénivelé positif</li>
+                <li><strong>Créer</strong> <br>Apprend à mettre en valeur un paysage à l’aquarelle. Vous serez guidé pas à pas pour réaliser votre œuvre.</li>
                 <li><strong>Matériel </strong> <br>Du matériel de peinture est à disposition en cas de besoin.</li>
               </ul>
 
               <br>
 
-              <h4>50 CHF</h4>              
-              <p>Prix famille sur demande</p>
+              <h4>60 CHF</h4>              
+              <p style="color: var(--color-text-secondary);">Prix famille sur demande</p>
 
               <!-- CTA -->
               <div class="card-footer-custom">
@@ -443,12 +456,85 @@
       </a>
     </section>
 
+    <!-- Section Livre d'or -->
+
+<section id="livre-or" class="container py-5">
+
+    <div class="text-center mb-5">
+      <h2 class="mb-3" style="color: var(--color-primary);">Livre d'Or</h2>
+      <h5 class="text-muted">Vos expériences, vos émotions, vos souvenirs</h5>
+    </div>
+
+    <div class="row g-3">
+
+      <!-- Témoignage 1 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="temoignage-card h-100">
+          <div class="etoiles">Découverte de l'aquarelle en Lavaux  - 15.11.2026</div>
+          <p>
+            Très bonne expérience avec une accompagnatrice souriante et bienveillante. Les explications pour l'aquarelle sont claires et compréhensibles même pour un néophyte. 
+            <br>Je recommande vivement ! 
+          </p>
+          <strong>— Jonathan V.</strong>
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="temoignage-card h-100">
+          <div class="etoiles">Aquarelle automnale - 10.10.2026</div>
+          <p>
+            Encore un Immense Merciiii Tessy pour cette Superbe journée 🥰 et les photos, très beaux moments de découverte et de détente  🎨 tout était parfait 👍 et de très belles rencontre aussi 🥰
+          </p>
+          <strong>— Andrea D.</strong>
+        </div>
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="temoignage-card h-100">
+          <div class="etoiles">Aquarelle automnale - 10.10.2026</div>
+          <p>
+            Un grand merci Tessy de nous avoir partagé ton beau coin de pays et ton talent tout en luminosité ! 
+          <br>
+J’ai aimé ce temps suspendu dans le calme de la nature en pleine concentration sur nos couleurs…. 
+<br>
+Et cette magnifique surprise de la poule de tétras-lyre, quel 🎁 !!!!
+          </p>
+          <strong>— Martine</strong>
+        </div>
+      </div>
+
+      <!-- Ajouter un témoignage -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="temoignage-card ajout-temoignage
+                    h-100 d-flex flex-column
+                    justify-content-center align-items-center">
+
+          <h3>Et vous ?</h3>
+          <p class="text-center">
+            Partagez votre expérience
+            et laissez une trace de votre passage.
+          </p>
+
+          <a href="https://forms.gle/CQAaUu9yhrVHPtjX9"
+             class="btn btn-livre-or">
+            Ajouter un témoignage
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+</section>
+
+
     <!-- Section Instagram -->
     <section class="container-fluid py-5">
       <div class="row g-2 align-items-center">
 
         <!-- Bloc Instagram -->
-        <div class="col-12 col-lg-4 text-center  d-flex flex-column justify-content-center">
+        <div class="col-12 col-lg-4 text-center  d-flex flex-column justify-content-center" style="color: var(--color-primary)">
           <!-- Lien vers le compte Instagram -->
           <a href="https://www.instagram.com/montagnart.ch/">
             <i class="fab fa-instagram mb-3"></i>

@@ -76,7 +76,7 @@
     }
 
     #FAQ a:hover {
-      color: #f3af87;
+      color: var(--color-accent);
       /* Change la couleur au survol */
       text-decoration: none;
       /* Assure que le soulignement reste désactivé */
@@ -116,16 +116,17 @@
 
     /* bouton fermé */
     .custom-accordion .accordion-button {
-      background-color: #ffe4d4;
-      color: #cf0001;
-      font-weight: 500;
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      font-weight: 300;
+      font-size: x-large;
       box-shadow: none;
     }
 
     /* bouton ouvert */
     .custom-accordion .accordion-button:not(.collapsed) {
-      background-color: #f3af87;
-      color: white;
+      background-color: var(--color-accent);
+      color: var(--color-white);
     }
 
     /* flèche */
@@ -135,15 +136,15 @@
 
     /* contenu */
     .custom-accordion .accordion-body {
-      background-color: #fff7f2;
-      color: #333;
+      background-color: var(--color-white);
+      color: var(--color-text);
       line-height: 1.6;
     }
 
     /* hover */
     .custom-accordion .accordion-button:hover {
-      background-color: #cf0001;
-      color: white;
+      background-color: var(--color-primary);
+      color: var(--color-white);
     }
   </style>
 </head>
@@ -169,22 +170,19 @@
       <div class="row">
         <!-- TEXTE -->
         <div class="col-md-6 text-container">
-          <p class="mb-5" style="font-size: 80%;">BASEE EN GRUYERE</p>
-          <h2 class="mb-5">Hello, moi c'est Tessy !</h2>
+          <p class="mb-3" style="font-size: 80%;">BASEE EN GRUYERE</p>
+          <h2 class="mb-3" style="color: var(--color-primary)">Tessy Veillard, accompagnatrice en montagne et bien plus</h2>
           <p>
-            Accompagnatrice en montagne, j’ai fondé Montagn’Art dans le but de
-            transmettre ma passion pour la montagne. Depuis mon plus jeune âge, je randonne en montagne et
-            dans la nature. J’ai toujours aimé tout ce qui touche à la nature.
-            Ma seconde passion est le dessin. Ce passe-temps libérateur m’a
-            permis de développer ma créativité. C’est en relation avec cet
-            intérêt pour l’art qu’en 2015, j’ai obtenu mon CFC de
-            dessinatrice-constructrice en microtechnique. Puis en 2023, j’ai
-            commencé une formation d’accompagnatrice en montagne chez Et Col
-            Et Pic. Grâce à cette formation, j’ai découvert la majestuosité
-            des paysages qui nous entourent sous un nouvel angle. Mon
-            émerveillement pour la nature ainsi que tous ces phénomènes,
-            m’amènent aujourd’hui à transmettre cet amour à tout un chacun au
-            travers d’activités proches de la nature.
+            Émerveillée par l’univers montagnard, c’est en 2023 que j’ai entamé une formation chez Et Col Et Pic dans le but de devenir accompagnatrice en montagne. Après avoir développé mon savoir, j’ai commencé cette nouvelle activité pleine de sens pour moi.
+          </p>
+          <p>
+            En effet, je m’étais d’abord formée dans un métier plus technique, Dessinatrice-Constructrice en Microtechnique. Ma passion pour le dessin m'y avait guidée. C’est depuis mon plus jeune âge que je dessine avec différentes techniques, d’où mon attrait pour la création. Après plusieurs années à me chercher professionnellement, j’ai découvert le métier qui me permet de revenir à mon engouement pour le monde du dehors.
+          </p>
+          <p>
+            Montagnarde dans l’âme, j’ai toujours aimé découvrir des nouveaux lieux sauvages. Observer la faune dans ces grands espaces, contempler les paysages et découvrir les détails de notre monde qui allument une étincelle en moi.
+          </p>
+          <p>
+            C’est de cet amour pour tous ces univers montagnard, forestier ou encore rural que je souhaite faire découvrir à tout un chacun ce qui m’émerveille. Vivre des expériences envoûtantes pour donner l’envie à tous de protéger ce qui nous entoure et prendre le temps d’admirer ce qui se passe hors de chez nous.
           </p>
         </div>
         <!-- IMAGE -->
@@ -198,19 +196,25 @@
   <!-- Section Art -->
   <section class="section-main py-3">
     <div class="image-block center-content"
-      style="background-image: url('img/MontagnArt_Qu\ est\ ce.webp'); height: 500px;">
+      style="background-image: url('img/MontagnArt_Qu\ est\ ce.webp'); height: 650px;">
       <div class="container text-center text-md-start" style="color: #ffe4d4;">
         <h2>Mon affinité avec l'Art</h2>
-        <p class="mt-5">
-          Je pratique le dessin depuis petite. Je prenais des cours de dessin pour m’améliorer et apprendre les
-          différentes techniques. Aujourd’hui, je pratique principalement le crayon, l’aquarelle, l’acrylique et la
-          peinture à l’huile.</p>
-        <p class="mt-5">
-          Au travers des Randonnées Artistiques, je veux vous offrir un moment pour vous. Pour que vous puissiez libérer
-          votre esprit et laisser libre court à votre créativité. Peindre un paysage vivant permet de le découvrir
-          autrement et d'apercevoir des éléments, des détails auxquels on n’aurait pas prêté attention. Toutes les
-          personnes de tous niveaux sont les bienvenues à ces randonnées.</p>
-          <div class="text-center mt-3 mb-5">
+        <p class="mt-3">
+          Depuis des années, mon carnet, mes pinceaux et ma palette d’aquarelle font partie de mes indispensables dans mon sac de randonnée.
+        </p>
+        <p class="mt-3">
+          Quoi de mieux que de se poser pour peindre une aquarelle devant un paysage vivant?
+          <br>
+          Le dessin me permet de prendre le temps d’être dans le présent. Profiter d’une atmosphère, d’une lumière et du moment unique vécu devant le paysage à cet instant.
+        </p>
+        <p class="mt-3">
+          Petite, je dessinais déjà beaucoup. J’ai appris des techniques grâce à des cours que je suivais. Dans ma vingtaine, je me suis remise à l’aquarelle. J’ai apprivoisé cette technique en autodidacte et avec les conseils de différents artistes. L’art est un éternel apprentissage que ce soit pour des débutant ou des aguerris. C’est pourquoi j’aime tous les échanges que je peux avoir, peu importe le niveau de la personne en face de moi.
+
+        </p>
+        <p class="mt-3">
+          Aujourd’hui, j’explore différentes techniques, le crayon, l'acrylique, l'aquarelle et le fusain. Je vous invite à découvrir mon univers et à explorer vous aussi votre talent durant les randonnées aquarelles que je propose.
+        </p>
+          <div class="text-center mt-3 mb-3">
               <a href="portfolio.html" class="btn-white mt-3 d-inline-block text-center">Découvre mon Portfolio</a>
             </div>
       </div>
@@ -223,26 +227,14 @@
       <div class="row">
         <!-- TEXTE -->
         <div class="col-md-8 text-container">
-          <h2 class="text-left mb-3">Montagn'Art</h2>
+          <h2 class="text-left mb-3" style="color: var(--color-primary)">Montagn'Art - Un lien entre mes deux passions</h2>
+          <h4 style="color: var(--color-primary)">La montagne</h4> 
           <p class="mb-3">
-            Le nom Montagn’Art regroupe deux de mes passions: la montagne et
-            le dessin. La montagne pour sa majestuosité et le sentiment de
-            liberté qu’elle m’offre. En arpentant les chemins de randonnée et
-            en observant les animaux qui y vivent, je m’émerveille à chaque
-            fois devant les spectacles qu’offrent la nature. Elle impressionne
-            par sa grandeur et sa beauté tout en sachant rappeler qu’elle peut
-            rester indomptable.</p>
+            Pour sa majestuosité et le sentiment de liberté qu’elle m’offre. En arpentant les chemins de randonnée et en observant les animaux qui y vivent, je m’émerveille à chaque fois devant les spectacles qu’offrent la nature. Elle impressionne par sa grandeur et sa beauté tout en sachant rappeler qu’elle peut rester indomptable.
+          </p>
+          <h4 style="color: var(--color-primary)">Le dessin</h4> 
           <p class="mb-3">
-            Le dessin me permet de m’évader dans mes pensées et de profiter de
-            l’instant. Il est également le moyen de retranscrire notre
-            ressenti. C’est pour ces raisons que j’aime le pratiquer en
-            montagne. Il permet de capter l’atmosphère d’un moment unique.
-            L’art se trouve sous de multiples formes que ce soit dans des
-            peintures, dans la formation des Alpes, les plantes ou la beauté
-            de la faune sauvage.</p>
-          <p>
-            Tout s’est alors parfaitement accordé pour en faire le nom de mon
-            entreprise.
+             Pour m'évader et de profiter de l’instant. Lorsque je dessine, je suis plongée et je vis le paysage qui se trouve en face de moi. C’est pour ces raisons que j’aime le pratiquer en montagne. Il permet de capter l’instant d’un moment unique. L’art se trouve sous de multiples formes que ce soit dans des peintures, dans la formation des Alpes, les plantes ou la beauté de la faune sauvage. C’est pourquoi l’art ne se fige pas uniquement à l’expression dans le dessin mais aussi dans tout ce qui nous entoure.
           </p>
         </div>
         <!-- IMAGE -->
@@ -258,7 +250,7 @@
 
   <section class="section-main py-3" id="FAQ">
     <div class="container">
-      <h2 class="mb-5">FAQ</h2>
+      <h2 class="mb-5" style="color: var(--color-primary)">FAQ</h2>
 
       <div class="accordion custom-accordion" id="faqAccordion">
 
@@ -439,7 +431,7 @@
         </div>-->
 
         <!-- Question 5 -->
-        <div class="accordion-item">
+        <div class="accordion-item" id="materiel">
           <h2 class="accordion-header">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">
               Quel matériel dois-je prendre ?

@@ -110,7 +110,7 @@
       background-color: var(--color-bg-main);
       border-radius: 12px;
       overflow: hidden;
-      transition: all 0.25s ease;
+      /*transition: all 0.25s ease;*/
       /*border: 1px solid rgba(0,0,0,0.05);*/
     }
 
@@ -140,22 +140,14 @@
     }
 
     .price {
-      color: #cf0001;
-      font-weight: 600;
+      color: var(--color-primary);
+      font-weight: 400;
       font-size: 0.95rem;
+
+      font-family: var(--font-heading);
     }
 
-    /* Hover seulement desktop */
-    @media (hover: hover) {
-      .product-card:hover {
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-      }
-
-      .small-img:hover {
-        transform: scale(1.1);
-      }
-    }
+   
 
     @media (max-width: 576px) {
       .product-info {
@@ -194,16 +186,21 @@
     }
 
     .btn-dark {
-      background-color: var(--color-bg-main);
-      color: var(--color-primary);
-      border: 1px solid var(--color-primary);
-      transition: transform 0.15s ease;
-    }
 
-    .btn-dark:hover {
       background-color: var(--color-primary);
       color: var(--color-white);
       border: 1px solid var(--color-primary);
+
+      transition: transform 0.15s ease;
+
+      font-family: var(--font-heading);
+    }
+
+    .btn-dark:hover {
+      background-color: var(--color-bg-main);
+      color: var(--color-primary);
+      border: 1px solid var(--color-primary);
+      
     }
 
     .btn-dark:active {
@@ -313,7 +310,7 @@
   <!-- Section Présentation -->
   <section class="section-main container-fluid py-5">
     <div class="container text-center">
-      <h2>Je vous propose quelques produits imprimés à partir de mes créations !</h2>
+      <h2  style="color: var(--color-primary)">Je vous propose quelques produits imprimés à partir de mes créations !</h2>
       <p>
         Si vous êtes interessés, contactez-moi par mail : <a
           href="mailto:contact@montagn-art.ch">contact@montagn-art.ch</a> ou par <a
@@ -329,7 +326,7 @@
   <!-- Section marques-page -->
   <section class="section-main">
     <div class="container">
-      <h4 class="text-left mb-5">Les marque-pages</h4>
+      <h4 class="text-left mb-5" style="color: var(--color-primary)">Les marque-pages</h4>
       <p class="text-center">
         5 marque-pages avec des illustrations peintes à l'aquarelle par mes soins. Ils sont imprimés sur un
         papier-carton texturé papier aquarelle.
@@ -356,7 +353,7 @@
               <img src="Mes produits/Marque_page_cerf.webp" alt="Marque-page cerf" loading="lazy" class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le cerf</h6>
+              <h5>Le cerf</h5>
               <p class="price">3 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Marque page - Le cerf', 3, 'marque-page')">
@@ -373,7 +370,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le héron</h6>
+              <h5>Le héron</h5>
               <p class="price">3 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Marque page - héron', 3, 'marque-page')">
@@ -390,7 +387,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le chalet</h6>
+              <h5>Le chalet</h5>
               <p class="price">3 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Marque page - chalet', 3, 'marque-page')">
@@ -407,7 +404,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le pêcheur</h6>
+              <h5>Le pêcheur</h5>
               <p class="price">3 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Marque page - pêcheur', 3, 'marque-page')">
@@ -424,7 +421,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>La vigne</h6>
+              <h5>La vigne</h5>
               <p class="price">3 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Marque page - vigne', 3, 'marque-page')">
@@ -442,7 +439,7 @@
   <!-- Section cartes -->
   <section class="section-main">
     <div class="container">
-      <h4 class="text-left mb-5">Les cartes de correspondance</h4>
+      <h4 class="text-left mb-5" style="color: var(--color-primary)">Les cartes de correspondance</h4>
       <p class="text-center">
         Les tirages des cartes de correspondance sont faits à partir d’aquarelles ou de peintures acryliques que j’ai
         réalisées. Elles sont imprimées sur du papier texturé lin et livrées avec une simple enveloppe blanche.
@@ -467,7 +464,7 @@
               <img src="Mes produits/Carte_Aigle_royal.webp" alt="Carte aigle" loading="lazy" class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>L'aigle</h6>
+              <h5>L'aigle</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2" onclick="addToCart('Carte - aigle',  4.5, 'carte')">
                 Ajouter
@@ -482,7 +479,7 @@
               <img src="Mes produits/Carte_Bouquetin.webp" alt="Carte bouquetin" loading="lazy" class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le bouquetin</h6>
+              <h5>Le bouquetin</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - bouquetin',  4.5, 'carte')">
@@ -498,7 +495,7 @@
               <img src="Mes produits/Carte_Cerf.webp" alt="Carte cerf" loading="lazy" class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le cerf</h6>
+              <h5>Le cerf</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2" onclick="addToCart('Carte - cerf',  4.5, 'carte')">
                 Ajouter
@@ -513,7 +510,7 @@
               <img src="Mes produits/Carte_Gypaete_barbu.webp" alt="Carte gypaete" loading="lazy" class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le gypaete</h6>
+              <h5>Le gypaete</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - gypaete',  4.5, 'carte')">
@@ -530,7 +527,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le chalet</h6>
+              <h5>Le chalet</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - chalet',  4.5, 'carte')">
@@ -547,7 +544,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>La Dent Blanche</h6>
+              <h5>La Dent Blanche</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - Dent Blanche',  4.5, 'carte')">
@@ -564,7 +561,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>La Pointe Dufour</h6>
+              <h5>La Pointe Dufour</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - Pointe Dufour',  4.5, 'carte')">
@@ -581,7 +578,7 @@
                 class="clickable-img">
             </div>
             <div class="product-info text-center">
-              <h6>Le Combin de Corbassiere</h6>
+              <h5>Le Combin de Corbassiere</h5>
               <p class="price">4.50 CHF</p>
               <button class="btn btn-dark btn-responsive mt-2 py-2"
                 onclick="addToCart('Carte - Combin Corbassiere', 4.5, 'carte')">
@@ -617,14 +614,14 @@
           <h5>Contactez-moi</h5>
 
           <div class="d-flex flex-column flex-md-row justify-content-center gap-2 mt-3">
-            <a class="btn-white btn-contact" href="mailto:contact@montagn-art.ch"> 📧 Par mail</a>
+            <a class="btn-white btn-contact" style="font-family: var(--font-body);" href="mailto:contact@montagn-art.ch"> 📧 Par mail</a>
 
-            <a class="btn-white btn-contact"
+            <a class="btn-white btn-contact" style="font-family: var(--font-body) ;"
               href="https://wa.me/41762061997?text=Bonjour%20je%20souhaite%20plus%20d'informations"> 💬 Par WhatsApp</a>
           </div>
-          <h5 class="mt-3">
+          <p class="mt-3">
             Envoi uniquement en Suisse, 2 CHF de frais d’envoi vous seront facturés par commande.
-          </h5>
+          </p>
         </div>
         </div>
     </section>
@@ -642,7 +639,7 @@
               <img src="Clip-art/MontagnArt-Date_calendrier.png" class="img-fluid" loading="lazy">
             </div>
             <div class="col-md-9">
-              <h3>Où me retrouver ?</h3>
+              <h3  style="color: var(--color-primary)">Où me retrouver ?</h3>
 
               Rien de prévu pour le moment, si tu es intéressé.e à collaborer n'hésite pas à me contacter !
 
