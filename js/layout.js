@@ -47,9 +47,9 @@ async function initHeader() {
     .getElementById("main-navbar")
     ?.classList.add(header.dataset.navbar);
 
-  document
-    .getElementById("navbar-logo")
-    ?.setAttribute("src", header.dataset.logo);
+  document.getElementById("navbar-logo")?.setAttribute("src", header.dataset.logo);
+
+document.querySelector(".menu-logo img")?.setAttribute("src", header.dataset.logo);
 }
 
 // ======================================
@@ -87,6 +87,31 @@ async function initFooter() {
 document.addEventListener("DOMContentLoaded", async function () {
 
   await initHeader();
+  initMobileMenu();
   await initFooter();
 
 });
+
+
+function initMobileMenu() {
+  const menu = document.getElementById("navbarNav");
+
+  if (!menu) return;
+
+  // Bloquer le défilement lorsque le menu est ouvert
+  menu.addEventListener("shown.bs.collapse", () => {
+    document.body.style.overflow = "hidden";
+  });
+
+  // Réactiver le défilement lorsque le menu est fermé
+  menu.addEventListener("hidden.bs.collapse", () => {
+    document.body.style.overflow = "";
+  });
+
+  // Fermer le menu avec la touche Échap
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.classList.contains("show")) {
+      bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    }
+  });
+}

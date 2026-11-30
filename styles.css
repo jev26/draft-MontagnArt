@@ -11,8 +11,8 @@
   --color-primary: #B9272D;
   --color-accent: #E9A987;
 
-  --color-text: #514542;
-  --color-text-secondary: #75635C;
+  --color-text: #59382B;
+  --color-text-secondary: #91664D;
   
   --color-white: #ffffff;
 
@@ -143,6 +143,8 @@ header .overlay-text {
   height: auto;
 }
 
+/* couleur des liens */
+
 .navbar-default .nav-link {
   color: var(--color-primary);
   /* Couleur par défaut des liens */
@@ -165,6 +167,8 @@ header .overlay-text {
   color: var(--color-accent);
 }
 
+/* bouton hamburger */
+
 .navbar-toggler {
   border: none !important;
 }
@@ -178,10 +182,156 @@ header .overlay-text {
   color: var(--color-primary);
 }
 
+/* menu déroulant classique */
+
 .dropdown-menu {
   right: 0;
   /* Aligne le menu déroulant à droite */
 }
+
+/* Éléments réservés au menu overlay */
+
+.menu-close,
+.menu-logo {
+  display: none;
+}
+
+
+/* ========================================
+   MENU MOBILE PLEIN ÉCRAN
+======================================== */
+
+@media (max-width: 991.98px) {
+
+  /* Le menu ouvert recouvre tout l'écran */
+  .navbar .navbar-collapse.show,
+  .navbar .navbar-collapse.collapsing {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: none;
+    margin: 0;
+    padding: 90px 25px 40px;
+
+    background-color: var(--color-bg-main);
+
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    overflow-y: auto;
+    z-index: 2000;
+    border-radius: 0;
+  }
+
+  /* Bouton de fermeture, croix */
+  .navbar .menu-close {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+
+    font-size: 42px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  /* Liste des liens */
+  .navbar .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Liens du menu */
+  .navbar .navbar-nav .nav-link {
+    color: var(--color-text);
+    font-size: 1.25rem;
+    font-weight: 500;
+    padding: 10px 15px;
+    text-align: center;
+  }
+
+  .navbar .navbar-nav .nav-link:hover {
+    color: var(--color-primary);
+  }
+  
+  .navbar .menu-close {
+    
+  }
+
+  /* Logo en haut à gauche du menu overlay */
+.navbar .menu-logo {
+  display: block;
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  z-index: 2;
+}
+
+.navbar .menu-logo img {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+  /* Header fermé : logo à gauche, hamburger à droite */
+  .navbar > .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar .navbar-brand {
+    margin-right: auto;
+  }
+
+  .navbar .navbar-toggler {
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+}
+
+/* ========================================
+   Navigation ordinateur
+======================================== */
+
+@media (min-width: 992px) {
+
+  .navbar .navbar-collapse {
+    position: static;
+    display: flex !important;
+    height: auto !important;
+    background: transparent;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .navbar .navbar-nav {
+    margin-left: auto;
+    align-items: center;
+  }
+
+  .navbar .navbar-toggler {
+    display: none;
+  }
+
+}
+
 
 /* =========================
    LINKS
@@ -610,3 +760,4 @@ button {
     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
   }
 }
+
