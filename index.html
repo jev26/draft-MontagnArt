@@ -125,70 +125,6 @@
       transition: transform 0.3s ease;
     }
 
-    /* Pour les cartes/box concepts */
-    .concept-card {
-      border-radius: var(--radius);
-      padding: var(--spacing);
-      box-shadow: var(--shadow-medium);
-
-      /*border: 10px solid #ffe4d4;*/
-      color: #ffe4d4;
-      text-align: center;
-
-      position: relative;
-      /* indispensable */
-      overflow: hidden;
-      /* évite les débordements */
-    }
-
-    .concept-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.2);
-      z-index: 1;
-      transition: background 0.3s ease;
-    }
-
-    .concept-card:hover::before {
-      background: rgba(0, 0, 0, 0.5);
-    }
-
-    .concept-card>* {
-      position: relative;
-      z-index: 2;
-    }
-
-    .bg-concept {
-      background-size: cover;
-      background-position: center;
-    }
-
-    .bg-concept-1 {
-      background-image: url('img-concepts/Site_fond_randonnee_nature.png');
-    }
-
-    .bg-concept-2 {
-      background-image: url('img-concepts/Site_fond_randonnee_artistique.png');
-    }
-
-    .bg-concept-3 {
-      background-image: url('img-concepts/Site_fond_randonnee_thematique01.png');
-    }
-
-    .bg-concept-4 {
-      background-image: url('img-concepts/Site_fond_randonnee_trek.png');
-    }
-
-    .bg-concept-5 {
-      background-image: url('img-concepts/Site_fond_atelier_creatif.png');
-    }
-
-    .bg-concept-6 {
-      background-image: url('img-concepts/Site_fond_randonnee_sur_mesure.png');
-    }
-
-
 /* pour intégration vidéo */
     .video-square {
     width: 80%;
@@ -334,15 +270,15 @@
     <section>
       <div class="row g-0 align-items-center">
         <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
-          <img src="img/Montagn-art_banniereAccueil-Decouvre.png" class="img-fluid"
+          <img src="img/Montagn-art_banniereAccueil-Decouvre.webp" class="img-fluid"
                 alt="Découvre" loading="lazy" decoding="async" />
         </div>
         <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
-          <img src="img/Montagn-art_banniereAccueil-Observe.png" class="img-fluid"
+          <img src="img/Montagn-art_banniereAccueil-Observe.webp" class="img-fluid"
                 alt="Observe" loading="lazy" decoding="async" />
         </div>
         <div class="col-md-4 d-flex justify-content-center" style="flex-direction: column;">
-          <img src="img/Montagn-art_banniereAccueil-Cree.png" class="img-fluid"
+          <img src="img/Montagn-art_banniereAccueil-Cree.webp" class="img-fluid"
                 alt="Crée" loading="lazy" decoding="async" />
         </div>
       </div>
@@ -408,7 +344,7 @@
           <article class="card-custom h-100">
 
             <!-- Image -->
-            <img src="img/Montagn-art_Aquarelle-Prealpes-small.jpg" class="img-card"
+            <img src="img/Montagn-art_Aquarelle-Prealpes.webp" class="img-card"
               alt="Aquarelle Préalpes" loading="lazy" decoding="async">
 
             <!-- Contenu -->
