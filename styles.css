@@ -127,6 +127,8 @@ header {
   background-image: url("img/MontagnArt_Contact.webp");
   background-position: center;
   height: 70vh;
+  background-size: cover;
+  position: relative;
 }
 
 header .overlay-text {
@@ -523,8 +525,6 @@ footer .social-icons a {
 
   object-fit: cover;
   border-radius: var(--radius);
-
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
 
 .carousel-text {
@@ -559,7 +559,6 @@ footer .social-icons a {
 /* Style des flèches de navigation */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
-  /*background-color: black;*/
   border-radius: 50%;
 }
 
