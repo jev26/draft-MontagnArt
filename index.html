@@ -125,17 +125,21 @@
       transition: transform 0.3s ease;
     }
 
-/* pour intégration vidéo */
-    .video-square {
-    width: 80%;
+/* Intégration vidéo */
+.video-square {
+    width: 100%;
     aspect-ratio: 1 / 1;
     overflow: hidden;
     position: relative;
 }
 
 .video-square iframe {
-    width: 100%;
+    position: absolute;
+    width: 177.78%;
     height: 100%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
     border: 0;
 }
 
@@ -177,8 +181,8 @@
 .btn-livre-or {
   background: var(--color-primary);
   color: var(--color-white);
-  border-radius: 30px;
-  padding: 9px 20px;
+  /*border-radius: 30px;
+  padding: 9px 20px;*/
 }
 
 .btn-livre-or:hover {
@@ -243,22 +247,22 @@
           </div>
 
           <!-- IMAGE -->
-          <div class="col-md-6 d-flex justify-content-center">
+          <!--<div class="col-md-6 d-flex justify-content-center">
             <img src="img/Val_Bagnes_1.webp" style="height: 50vh;" class="img-fluid rounded"
               alt="Randonnée au Val de Bagnes" loading="lazy" decoding="async" />
-          </div>
+          </div>-->
           
           
-          <!--<div class="col-md-6 d-flex justify-content-center">
+          <div class="col-md-6 d-flex justify-content-center">
     <div class="video-square">
         <iframe
-            src="https://www.youtube-nocookie.com/embed/KQqIugq8h50?autoplay=1&mute=1&loop=1&playlist=KQqIugq8h50&controls=0&playsinline=1&rel=0"
+            src="https://www.youtube-nocookie.com/embed/gI9WgW4JYNw?autoplay=1&mute=1&loop=1&playlist=gI9WgW4JYNw&controls=0&playsinline=1&rel=0"
             title="Montagn'Art"
             allow="autoplay; encrypted-media; picture-in-picture"
             allowfullscreen>
         </iframe>
     </div>
-</div>-->
+</div>
 
           
 
@@ -289,9 +293,11 @@
 
       <!-- Titre section -->
       <div class="text-center mb-5">
-        <h2 class="mb-3" style="color: var(--color-primary);"><i>Chaque randonnée est une oeuvre d'art unique, où la nature, l'effort et la découverte se
-            rencontrent pour
-            offrir une expérience. </i></h2>
+        <h2 class="mb-3" style="color: var(--color-primary);">
+          <i>Chaque randonnée est une expérience unique, où nature, découverte et créativité se rencontrent. 
+          <!--Chaque randonnée est une oeuvre d'art unique, où la nature, l'effort et la découverte se
+            rencontrent pour offrir une expérience. -->
+          </i></h2>
         <h4>Prochaines excursions proposées</h4>
       </div>
 
@@ -315,13 +321,13 @@
               <p style="font-weight: bold;"> Samedi 20 mars 2027 • 13h à 16h30 • Charmey (FR)</p>
 
               <h5 class="card-description text-center">
-                L’épicéa, ce résineux souvent appelé “sapin” regorge de secrets. Comprenez son histoire, nous approfondirons une de ses utilisations, le tavillonnage.
+                L’épicéa, ce résineux souvent appelé “sapin” regorge de secrets. Découvrez son histoire et l'une de ses utilisations traditionnelles : le tavillonnage.
               </h5>
 
               <!-- Infos -->
               <ul class="card-infos">
                 <li><strong>Effort demandé</strong><br>Parcours facile - 6 km avec  200 m de dénivelé positif sur chemin de randonnée</li>
-                <li><strong>Découvrer</strong><br>Le cheminement d’un savoir-faire ancestral, classé au patrimoine vous sera dévoilé. Apprenez à différencier les résineux qui recouvrent les préalpes et les enjeux de la forêt.</li>
+                <li><strong>Découvrez</strong><br>Le cheminement d’un savoir-faire ancestral, classé au patrimoine vous sera dévoilé. Apprenez à différencier les résineux qui recouvrent les préalpes et les enjeux de la forêt.</li>
               </ul>
 
               <br>
@@ -332,7 +338,7 @@
               <!-- CTA -->
               <div class="card-footer-custom">
                 <a class="btn-red" href="https://forms.gle/f1gKYBk8fiDe6SvQ7">
-                  Inscription
+                  S'inscrire à cette randonnée
                 </a>
               </div>
 
@@ -363,7 +369,7 @@
               <!-- Infos -->
               <ul class="card-infos">
                 <li><strong>Effort demandé</strong> <br>Parcours moyen - 8 km avec 500m de dénivelé positif</li>
-                <li><strong>Créer</strong> <br>Apprend à mettre en valeur un paysage à l’aquarelle. Vous serez guidé pas à pas pour réaliser votre œuvre.</li>
+                <li><strong>Créez</strong> <br>Apprenez à mettre en valeur un paysage à l’aquarelle. Je vous accompagne pas à pas dans la réalisation de votre aquarelle, même si vous débutez.</li>
                 <li><strong>Matériel </strong> <br>Du matériel de peinture est à disposition en cas de besoin.</li>
               </ul>
 
@@ -375,7 +381,7 @@
               <!-- CTA -->
               <div class="card-footer-custom">
                 <a class="btn-red" href="https://forms.gle/HN3WxjkMfyRP287R8">
-                  Inscription
+                  S'inscrire à cette randonnée
                 </a>
               </div>
 
@@ -483,7 +489,7 @@ Et cette magnifique surprise de la poule de tétras-lyre, quel 🎁 !!!!
         <div class="col-12 col-lg-4 text-center  d-flex flex-column justify-content-center" style="color: var(--color-primary)">
           <!-- Lien vers le compte Instagram -->
           <a href="https://www.instagram.com/montagnart.ch/">
-            <i class="fab fa-instagram mb-3"></i>
+            <i class="fab fa-instagram mb-3" style="font-size: 2rem;"></i>
             <p class="mb-2 fw-bold">SUIVEZ MES AVENTURES</p>
             @montagnart.ch
           </a>
@@ -513,6 +519,7 @@ Et cette magnifique surprise de la poule de tétras-lyre, quel 🎁 !!!!
         </div>
       </div>
     </section>
+    
   </main>
 
   <!-- Footer -->
